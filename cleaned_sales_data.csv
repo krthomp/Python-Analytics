@@ -1,0 +1,16 @@
+order_id,order_date,store_name,region,product,quantity,unit_price,customer_email,total
+1001,2026-01-05,Downtown Store,North,Coffee Beans,2.0,12.5,amy.lee@example.com,25.0
+1002,2026-01-07,Uptown Store,South,Green Tea,5.0,8.0,raj.patel@example.com,40.0
+1004,2026-01-10,Lakeside Store,East,Oat Milk,3.0,4.25,li.wang@example.com,12.75
+1012,2026-01-18,Uptown Store,South,Oat Milk,2.0,4.25,dan.cho@example.com,8.5
+1013,2026-01-19,Downtown Store,North,Oat Milk,4.0,4.25,eva.long@example.com,17.0
+1014,2026-01-20,Lakeside Store,East,Coffee Beans,3.0,12.5,omar.diaz@example.com,37.5
+1015,2026-01-21,Uptown Store,South,Honey,2.0,9.75,nina.park@example.com,19.5
+1016,2026-01-22,Downtown Store,North,Green Tea,1.0,8.0,leo.chen@example.com,8.0
+1017,2026-01-23,Lakeside Store,East,Green Tea,6.0,8.0,ivy.nash@example.com,48.0
+1018,2026-01-24,Uptown Store,South,Coffee Beans,1.0,12.5,max.reed@example.com,12.5
+1019,2026-01-25,Downtown Store,North,Honey,3.0,9.75,zoe.hall@example.com,29.25
+1020,2026-01-26,Lakeside Store,East,Oat Milk,2.0,4.25,ben.cruz@example.com,8.5
+1021,2026-01-27,Uptown Store,South,Oat Milk,5.0,4.25,ruth.fox@example.com,21.25
+1022,2026-01-28,Downtown Store,North,Coffee Beans,2.0,12.5,carl.wu@example.com,25.0
+1024,2026-01-30,Uptown Store,South,Green Tea,2.0,8.0,abe.ross@example.com,16.0
